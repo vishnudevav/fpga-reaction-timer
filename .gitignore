@@ -1,0 +1,40 @@
+# Quartus build output
+db/
+incremental_db/
+output_files/
+qdb/
+tmp-clearbox/
+greybox_tmp/
+hc_output/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.pin
+*.jdi
+*.sld
+*.qarlog
+c5_pin_model_dump.txt
+*_assignment_defaults.qdf
+PLLJ_PLLSPE_INFO.txt
+
+# Programming files (rebuild from source)
+*.sof
+*.pof
+*.rbf
+
+# Simulation output
+simulation/
+work/
+transcript
+*.wlf
+*.vcd
+modelsim.ini
+vsim.wlf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
