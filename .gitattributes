@@ -1,0 +1,2 @@
+# Image ROM files are generated data: hide them from GitHub language stats and diffs
+*.mif linguist-generated=true -diff
